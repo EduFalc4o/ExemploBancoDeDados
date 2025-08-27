@@ -1,7 +1,7 @@
 package entidades
 
 import org.example.enumeradores.Funcao
-import org.example.enumeradores.Setor
+import org.example.enumeradores.Material
 import org.example.enumeradores.Sexo
 import java.math.BigDecimal
 class Profissional (
@@ -13,7 +13,7 @@ class Profissional (
     val salario : BigDecimal,
     val experiencia : Int,
     val habilidade : String,
-    val setor : Setor,
+    val setor : Material,
     val equipamento : List<String>
 ) : Pessoa(
     cpf = cpf,

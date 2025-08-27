@@ -1,6 +1,6 @@
-package enumeradores
+package org.example.enumeradores
 
-enum class Setor {
+enum class Material {
         FINANCEIRO, ADMINISTRACAO, LOGISTICA, MONTAGEM
 
 }
